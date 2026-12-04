@@ -1,0 +1,5 @@
+stage,candidate,run_id,batch_size,capacity,capacity_score_cutoff,strictly_above_cutoff,equal_to_cutoff,flagged,accuracy
+baseline,majority class (no change),,learn 2000 (2020-2022) / measure 1000 (2023),,,,,,0.905
+2023 holdout,candidate-logreg,e319639445c6414c8b0399fcb4d1e50d,1000,40,0.5123279336100118,39,1,40,
+2023 holdout,candidate-tree,0e3e2c003ee8453db19ec63533c3a3a0,1000,40,0.6944444444444444,22,22,40,
+2024 list,candidate-logreg,e319639445c6414c8b0399fcb4d1e50d,500,20,0.5574463382879805,19,1,20,

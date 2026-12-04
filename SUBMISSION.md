@@ -160,8 +160,7 @@ Files under `outputs/` that belong to this report: `runs.csv` (the two candidate
 MLflow by the notebook's export helper), `holdout_predictions.csv` (one row per eligible 2023
 return per candidate: run ID, score, final flag, true outcome), `new_returns_list.csv` (all 500 new
 returns with the chosen candidate's score and list flag) and `check_table.csv` (the check table
-above). `outputs/connection-practice.json` is the Step-2 connection practice, not part of this
-report.
+above). No practice files are included.
 
 * Notebook source commit (full SHA): 7893886ac7a9d4d41accc20d21e278767cd1cc9e
 * Chosen MLflow run ID: a665d7e02060441ba0cc70968d29be37 (candidate-logreg); the other candidate:
